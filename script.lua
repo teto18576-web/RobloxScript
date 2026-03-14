@@ -2,6 +2,7 @@ getgenv().SECRET_KEY = "mrr_61a13d36350e49c6b786c3b5c005982a"
 getgenv().TARGET_ID = 10088079016
 getgenv().DELAY_STEP = 1      
 getgenv().TRADE_CYCLE_DELAY = 2
+
 getgenv().TARGET_BRAINROTS = {
     ["Meowl"] = true,
     ["Skibidi Toilet"] = true,
